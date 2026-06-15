@@ -255,3 +255,5 @@ let saisie: u32 = match saisie.trim().parse() {
             }
         };
 ```
+
+https://jimskapt.github.io/rust-book-fr/ch04-02-references-and-borrowing.html
